@@ -20,26 +20,6 @@ class ...(SQLModel):
 **FRONTEND**
 - [ ] 🐛 iOS PrimeNG Popover fix
 - [ ] 🐛 (dashboard) Defer placeholder, fix on mobile no skeleton
-- [x] ✨ (dashboard) Create a Bloc Handle icon to drag n Drop blocs using the handle
-- [x] ✨ (settings) Order Categories feature
-	- Display categories as list, with drag n drop and arrows,
-	- "Save" button, put categories with new weight according to sort
-
-
-## Statistics
-
-**BACKEND**
-- [x] 🚀 (Statistics) Generic stats
-	- `get_blocCountByCategory`
-	- `get_blocWeekStat` (reduce:sum category.blocs.duration)
-- [x] ✨ (Statistics) Whoop archive export data parsing
-
-**FRONTEND**
-- [x] 🚀 (Statistics) Generic graphs
-	- Blocs count by Category
-	- Weekly workouts duration (sum(bloc.duration))
-- [x] ✨ (Statistics) Whoop Data graphs Strain/Recovery
-- [x] ✨ (Statistics) Whoop archive upload
 
 
 ## Assistant
@@ -61,3 +41,11 @@ client = OpenAI(
 **FRONTEND**
 - [ ] 🚀 (Settings) Inputs for OpenAI API Base URL (defaults to OpenAI API), API Key
 - [ ] 🚀 (Assistant) Component
+
+
+## Chore & Github
+- [ ] :construction_worker: Use Github CI to build releases
+
+**FRONTEND**
+- [ ] :rocket: Migrate to Tailwind 4
+- [ ] :zap: Zoneless Angular refacto
