@@ -20,8 +20,8 @@ class ...(SQLModel):
 **FRONTEND**
 - [ ] 🐛 iOS PrimeNG Popover fix
 - [ ] 🐛 (dashboard) Defer placeholder, fix on mobile no skeleton
-- [ ] ✨ (dashboard) Create a Bloc Handle icon to drag n Drop blocs using the handle
-- [ ] ✨ (settings) Order Categories feature
+- [x] ✨ (dashboard) Create a Bloc Handle icon to drag n Drop blocs using the handle
+- [x] ✨ (settings) Order Categories feature
 	- Display categories as list, with drag n drop and arrows,
 	- "Save" button, put categories with new weight according to sort
 
@@ -29,17 +29,17 @@ class ...(SQLModel):
 ## Statistics
 
 **BACKEND**
-- [ ] 🚀 (Statistics) Generic stats
+- [x] 🚀 (Statistics) Generic stats
 	- `get_blocCountByCategory`
 	- `get_blocWeekStat` (reduce:sum category.blocs.duration)
-- [ ] ✨ (Statistics) Whoop archive export data parsing
+- [x] ✨ (Statistics) Whoop archive export data parsing
 
 **FRONTEND**
-- [ ] 🚀 (Statistics) Generic graphs
+- [x] 🚀 (Statistics) Generic graphs
 	- Blocs count by Category
 	- Weekly workouts duration (sum(bloc.duration))
-- [ ] ✨ (Statistics) Whoop Data graphs Strain/Recovery
-- [ ] ✨ (Statistics) Whoop archive upload
+- [x] ✨ (Statistics) Whoop Data graphs Strain/Recovery
+- [x] ✨ (Statistics) Whoop archive upload
 
 
 ## Assistant
