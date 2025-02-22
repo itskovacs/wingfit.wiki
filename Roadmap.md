@@ -20,7 +20,8 @@ class ...(SQLModel):
 **FRONTEND**
 - [ ] 🐛 iOS PrimeNG Popover fix
 - [ ] 🐛 (dashboard) Defer placeholder, fix on mobile no skeleton
-
+- [ ] 🌙 Dark mode support
+- [ ] 🕒 Timer (EMOM, AMRAP, ...)
 
 ## Assistant
 
