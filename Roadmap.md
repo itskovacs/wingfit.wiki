@@ -20,7 +20,6 @@ class ...(SQLModel):
 **FRONTEND**
 - [ ] 🐛 iOS PrimeNG Popover fix
 - [ ] 🐛 (dashboard) Defer placeholder, fix on mobile no skeleton
-- [ ] 🌙 Dark mode support
 - [ ] 🕒 Timer (EMOM, AMRAP, ...)
 
 ## Assistant
@@ -48,5 +47,4 @@ client = OpenAI(
 - [ ] :construction_worker: Use Github CI to build releases
 
 **FRONTEND**
-- [ ] :rocket: Migrate to Tailwind 4
 - [ ] :zap: Zoneless Angular refacto
