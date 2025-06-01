@@ -10,6 +10,7 @@
 **FRONTEND**
 - [ ] 🐛 iOS PrimeNG Popover fix
 - [ ] 🐛 (dashboard) Defer placeholder, fix on mobile no skeleton
+- [ ] :sparkles: Make a documentation or guided-tour
 
 
 ### Admin Panel
