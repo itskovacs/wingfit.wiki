@@ -23,6 +23,7 @@
 - [ ] :zap: Option to use Whoop API directly
 - [ ] :zap: Whoop Export: "magic" checkbox, trying to correct the Whoop date errors (eg: 27 27 29 -> 27 **28 magic** 29)
 - [ ] :sparkles: Apple Watch data parsing
+- [ ] ✨ Hardcoded `INFO` Category in graph, to display Strain/Recovery/Info if the day had an info (sick, vacation, etc.)
 
 
 ### Assistant
