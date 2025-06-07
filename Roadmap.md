@@ -3,9 +3,10 @@
 **BACKEND**
 - [ ] 🎨 enhance logging
 - [ ] 🎨 Utils structure refacto: `utils/security.py`, ...
-- [ ] :rocket: OIDC Authentication support
+- [ ] 🚀 OIDC Authentication support
 - [ ] ✨ API Token to full usage API, retrieve user based on Token
-- [ ] 🚀 PRAGMA SQLITE Foreign Key - Category Delete cascade
+- [ ] 🚀 PRAGMA SQLITE Foreign Key - Delete cascade
+- [ ] ✨ Registration enable/disable
 
 **FRONTEND**
 - [ ] 🐛 iOS PrimeNG Popover fix
@@ -14,12 +15,13 @@
 
 
 ### Admin Panel
-- [ ] :rocket: Create an Admin Panel to manage users and Wingfit App
+- [ ] :rocket: Create an Admin Panel to manage users
 - [ ] :sparkles: Restore data feature
 
 
 ### Statistics
 - [ ] :zap: Option to use Whoop API directly
+- [ ] :zap: Whoop Export: "magic" checkbox, trying to correct the Whoop date errors (eg: 27 27 29 -> 27 **28 magic** 29)
 - [ ] :sparkles: Apple Watch data parsing
 
 
