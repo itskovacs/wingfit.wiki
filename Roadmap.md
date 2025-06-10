@@ -2,7 +2,6 @@
 
 **BACKEND**
 - [ ] 🎨 enhance logging
-- [ ] 🎨 Utils structure refacto: `utils/security.py`, ...
 - [ ] 🚀 OIDC Authentication support
 - [ ] ✨ API Token to full usage API, retrieve user based on Token
 - [ ] ✨ Registration enable/disable
