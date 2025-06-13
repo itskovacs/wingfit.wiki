@@ -1,6 +1,8 @@
 ## Features & QOL
 
 **BACKEND**
+- [ ] :zap: Use SQLAlchemy / Pydantic without SQLModel dependancy
+- [ ] :zap: Use Alembic for db migrations
 - [ ] :zap: Better OIDC Authentication support
 - [ ] :sparkles:  API Token to full usage API, retrieve user based on Token
 - [ ] :sparkles: MFA QRCode image generation
