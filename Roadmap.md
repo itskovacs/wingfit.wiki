@@ -1,7 +1,6 @@
 ## Features & QOL
 
 **BACKEND**
-- [ ] :zap: Use SQLAlchemy / Pydantic without SQLModel dependancy
 - [ ] :zap: Use Alembic for db migrations
 - [ ] :zap: Better OIDC Authentication support
 - [ ] :sparkles:  API Token to full usage API, retrieve user based on Token
@@ -13,14 +12,15 @@
 
 ### Admin Panel
 - [ ] :sparkles: Manage config
-- [ ] :sparkles: Restore data feature
 
 
 ### Statistics
 - [ ] :zap: Option to use Whoop API directly
-- [ ] :sparkles: Apple Watch parsing
-- [ ] :sparkles: Gauges for daily metrics (steps, flights, weekly training duration, ...)
-
+- [ ] :sparkles: Support for Apple Watch parsing (via Apple Health app export)
+- [ ] :sparkles: Support for other smartwatch (Google Pixel, Samsung Watch, Garmin)
+- [ ] :top: Calculate Strain/Recovery based on other metrics for Apple Watch and others
+- [ ] :sparkles: Create a shortcut on iPhone to directly share from the Phone to Wingfit the Health export to parse
+- [ ] :lipstick: Allow users to choose their preferred HRV method (e.g. SDNN, RMSSD) when available
 
 ### Assistant
 **BACKEND**
@@ -48,3 +48,6 @@ client = OpenAI(
 **FRONTEND**
 - [ ] :zap: Zoneless Angular refacto
 - [ ] :zap: Use Angular signals
+
+**BACKEND**
+- [ ] :zap: Define Exceptions constants (`Define a constant instead of duplicating this literal "Invalid Token" 3 times.`, using `constant.py`)
