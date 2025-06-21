@@ -8,6 +8,7 @@
 
 **FRONTEND**
 - [ ] :sparkles: Make a documentation or guided-tour
+- [ ] :sparkles: Public SharedWeek feature
 
 
 ### Admin Panel
