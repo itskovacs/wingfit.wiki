@@ -25,6 +25,7 @@
 - [ ] :lipstick: Allow users to choose their preferred HRV method (e.g. SDNN, RMSSD) when available
 - [ ] :sparkles: Month milestones instead of 30 days rolling days
 - [ ] :lipstick: Fix overflow-x on mobile
+- [ ] :zap: Handle smartwatch Brand changing
 
 ### Assistant
 **BACKEND**
