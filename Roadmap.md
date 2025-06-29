@@ -9,6 +9,7 @@
 **FRONTEND**
 - [ ] :sparkles: Make a documentation or guided-tour
 - [ ] :sparkles: Public SharedWeek feature
+- [ ] :art: Use camelCase style-guide
 
 
 ### Admin Panel
@@ -23,6 +24,7 @@
 - [ ] :sparkles: Create a shortcut on iPhone to directly share from the Phone to Wingfit the Health export to parse
 - [ ] :lipstick: Allow users to choose their preferred HRV method (e.g. SDNN, RMSSD) when available
 - [ ] :sparkles: Month milestones instead of 30 days rolling days
+- [ ] :lipstick: Fix overflow-x on mobile
 
 ### Assistant
 **BACKEND**
