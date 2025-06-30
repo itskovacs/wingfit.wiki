@@ -26,6 +26,7 @@
 - [x] :sparkles: Month milestones instead of 30 days rolling days
 - [ ] :lipstick: Fix overflow-x on mobile
 - [ ] :zap: Handle smartwatch Brand changing
+- [ ] :sparkles: Candlestick-like graph for weekday duration
 
 ### Assistant
 **BACKEND**
